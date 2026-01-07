@@ -155,7 +155,7 @@ const Footer = () => {
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-emerald-400 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <span className="text-gray-400">info@evchargeng.com</span>
+                <span className="text-gray-400">info@TCC NG.com</span>
               </li>
               <li className="flex items-start space-x-3">
                 <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-emerald-400 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -189,7 +189,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-500 text-sm">
-            © {new Date().getFullYear()} EVChargeNG. All rights reserved.
+            © {new Date().getFullYear()} TCC NG. All rights reserved.
           </p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <Link href="/privacy" className="text-gray-500 hover:text-emerald-400 text-sm transition-colors">

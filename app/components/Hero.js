@@ -8,13 +8,13 @@ const Hero = () => {
   const slides = [
     {
       id: 1,
-      image: 'im1.webp',
+      image: 'im2.webp',
       title: 'Professional EV Charger Installation',
       subtitle: 'Expert installation services across Nigeria'
     },
     {
       id: 2,
-      image: 'im2.webp',
+      image: 'im1.webp',
       title: 'High-Quality EV Chargers',
       subtitle: 'Premium equipment for optimal performance'
     },

@@ -11,7 +11,7 @@ const Testimonials = () => {
       name: 'Adebayo Johnson',
       role: 'Tesla Model 3 Owner',
       location: 'Lagos',
-      content: 'EVChargeNG installed my home charger within 48 hours. Professional service from start to finish. My charger has been working perfectly for 6 months now!',
+      content: 'TCC NG installed my home charger within 48 hours. Professional service from start to finish. My charger has been working perfectly for 6 months now!',
       rating: 5,
       image: '👨🏾‍💼'
     },
@@ -29,7 +29,7 @@ const Testimonials = () => {
       name: 'Business Complex',
       role: 'Commercial Installation',
       location: 'Port Harcourt',
-      content: 'We installed 10 EV charging stations in our office complex. EVChargeNG handled everything from planning to installation. Our employees love it!',
+      content: 'We installed 10 EV charging stations in our office complex. TCC NG handled everything from planning to installation. Our employees love it!',
       rating: 5,
       image: '🏢'
     },
